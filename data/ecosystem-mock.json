@@ -1,0 +1,51 @@
+{
+  "platform": "DROPZONE",
+  "title": "BGMI Competitive Esports & Talent Ecosystem",
+  "region": "India",
+  "designSystem": {
+    "canvas": ["#FAF9F6", "#F4F3EF"],
+    "brandAccent": ["#1D4ED8", "#0052FF"],
+    "structuralAnchors": ["#0B132B", "#111827"],
+    "prestigeHighlights": ["#D97706", "#F59E0B"]
+  },
+  "featuredTournament": {
+    "id": "DZ-S04-OPEN",
+    "name": "DROPZONE INDIA PRO SERIES — SPLIT 4",
+    "prizePoolINR": 500000,
+    "registeredSquads": 58,
+    "maxSquads": 64,
+    "maps": ["Erangel", "Miramar", "Sanhok"]
+  },
+  "players": [
+    {
+      "uid": "#DZ-8492",
+      "ign": "KRONOS_IND",
+      "role": "IGL",
+      "elo": 2480,
+      "tier": "CONQUEROR",
+      "kd": 4.82,
+      "avgDamage": 742,
+      "mvpCount": 19
+    },
+    {
+      "uid": "#DZ-3109",
+      "ign": "VEX_BLITZ",
+      "role": "ASSAULTER",
+      "elo": 2455,
+      "tier": "CONQUEROR",
+      "kd": 5.34,
+      "avgDamage": 815,
+      "mvpCount": 22
+    },
+    {
+      "uid": "#DZ-7741",
+      "ign": "ZERO_SCOPE",
+      "role": "SNIPER",
+      "elo": 2410,
+      "tier": "ACE DOMINATOR",
+      "kd": 4.61,
+      "avgDamage": 690,
+      "mvpCount": 14
+    }
+  ]
+}

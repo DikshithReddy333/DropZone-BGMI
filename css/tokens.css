@@ -1,0 +1,38 @@
+/* DROPZONE Design Tokens — Daylight-First Swiss Editorial System */
+:root {
+  /* Primary Canvas (65%–70%) */
+  --bg-canvas: #FAF9F6;
+  --bg-surface: #F4F3EF;
+  --bg-card: #FFFFFF;
+
+  /* Primary Brand & Interactive Accents (20%–25%) */
+  --accent-primary: #0052FF;
+  --accent-primary-hover: #1D4ED8;
+  --accent-tint: rgba(0, 82, 255, 0.08);
+
+  /* Typography & Structural Anchors (5%–10%) */
+  --ink-navy: #0B132B;
+  --ink-black: #111827;
+  --ink-muted: #4B5563;
+  --ink-subtle: #6B7280;
+
+  /* Prestige & Tier Highlights (<2%) */
+  --prestige-gold: #D97706;
+  --prestige-amber: #F59E0B;
+  --prestige-tint: rgba(217, 119, 6, 0.12);
+
+  /* Borders & Grid Lines */
+  --border-hairline: #E5E7EB;
+  --border-strong: #0B132B;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+  --container-max: 1240px;
+}
